@@ -3,7 +3,7 @@
 
 int main(int argc, char *argv[]) {
     if(argc>2){
-        fprintf(stderr, "Erro: invalid argument\n");
+        fprintf(stderr, "Error: invalid argument\n");
         return 1;
     }
 
